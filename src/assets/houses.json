@@ -1,0 +1,340 @@
+[
+    {
+        "id": 1,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 400,
+        "images": "./images/h1.jpg",
+        "beds": 3,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 400,
+        "location": {
+            "city": "Borama",
+            "district": "Fardaha"
+        }
+    },
+    {
+        "id": 2,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 300,
+        "images": "./images/h2.jpg",
+        "beds": 4,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1584622826074-9724d78e0a33?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 350,
+        "location": {
+            "city": "Hargaysa",
+            "district": "Xero-Awor"
+        }
+    },
+    {
+        "id": 3,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 490,
+        "images": "./images/h3.jpg",
+        "beds": 5,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 500,
+        "location": {
+            "city": "Burco",
+            "district": "Hodan-Qaylo"
+        }
+    },
+    {
+        "id": 4,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 660,
+        "images": "./images/h4.jpg",
+        "beds": 3,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 420,
+        "location": {
+            "city": "Boroma",
+            "district": "Sheek-Cali"
+        }
+    },
+    {
+        "id": 5,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 750,
+        "images": "./images/h5.jpg",
+        "beds": 4,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1584622826074-9724d78e0a33?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 550,
+        "location": {
+            "city": "Muqdisho",
+            "district": "Warta-Nabada"
+        }
+    },
+    {
+        "id": 6,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 430,
+        "images": "./images/h6.jpg",
+        "beds": 5,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 480,
+        "location": {
+            "city": "Muqdisho",
+            "district": "Warta-Nabada"
+        }
+    },
+    {
+        "id": 7,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 420,
+        "images": "./images/h7.jpg",
+        "beds": 3,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 360,
+        "location": {
+            "city": "Boroma",
+            "district": "Cali-Black"
+        }
+    },
+    {
+        "id": 8,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 290,
+        "images": "./images/h8.jpg",
+        "beds": 4,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 380,
+        "location": {
+            "city": "Hargeisa",
+            "district": "New-Hargeisa"
+        }
+    },
+    {
+        "id": 9,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 350,
+        "images": "./images/h9.jpg",
+        "beds": 5,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1584622826074-9724d78e0a33?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 520,
+        "location": {
+            "city": "Hargeisa",
+            "district": "Shacabka"
+        }
+    },
+    {
+        "id": 10,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 280,
+        "images": "./images/h10.jpg",
+        "beds": 3,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 400,
+        "location": {
+            "city": "Garowe",
+            "district": "Barxada"
+        }
+    },
+    {
+        "id": 11,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 260,
+        "images": "./images/h11.jpg",
+        "beds": 4,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 430,
+        "location": {
+            "city": "Galkacyo",
+            "district": "Luqumo"
+        }
+    },
+    {
+        "id": 12,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 260,
+        "images": "./images/h12.jpg",
+        "beds": 5,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 450,
+        "location": {
+            "city": "Galkacyo",
+            "district": "Luqumo"
+        }
+    },
+    {
+        "id": 13,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 260,
+        "images": "./images/h13.jpg",
+        "beds": 3,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616594039964-40891a909d99?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1584622826074-9724d78e0a33?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 370,
+        "location": {
+            "city": "Boroma",
+            "district": "Cali-Black"
+        }
+    },
+    {
+        "id": 14,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 260,
+        "images": "./images/h14.jpg",
+        "beds": 4,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1595526114035-0c54f07a03d6?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 1,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 390,
+        "location": {
+            "city": "Boroma",
+            "district": "Cali-Black"
+        }
+    },
+    {
+        "id": 15,
+        "title": "ku nasi naftaada hooy qurxoon",
+        "price": 260,
+        "images": "./images/h15.jpg",
+        "beds": 5,
+        "bedImg": [
+            "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1522771753033-6a586b911b3e?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=60"
+        ],
+        "baths": 2,
+        "bathsImg": [
+            "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=60",
+            "https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=600&q=60"
+        ],
+        "area": 500,
+        "location": {
+            "city": "Boroma",
+            "district": "Cali-Black"
+        }
+    }
+]
